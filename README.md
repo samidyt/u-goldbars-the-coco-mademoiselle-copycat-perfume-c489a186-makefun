@@ -1,8 +1,8 @@
 # u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-makefun
 
-[![make.fun · u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/samidyt/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-makefun/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/samidyt/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-makefun/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![make.fun](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/samidyt/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-makefun/rank.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/samidyt/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186-makefun/reward.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 Golden Hour Mademoiselle — a short, simple DIY perfume recipe in the spirit of Coco Mademoiselle: Sicilian orange and bergamot on top, May rose, jasmine and lychee in the heart, patchouli, vetiver, vanilla and white musk at the base. One afternoon, ordinary ingredients, no lab gear. Its own twist: the bright top notes go in last, so the citrus stays sparkling instead of sinking into the base.
 
